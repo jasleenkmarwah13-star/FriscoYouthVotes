@@ -1,5 +1,7 @@
 import { z } from 'zod';
-import { insertVoteSchema, votes } from './schema';
+import { insertVoteSchema, votes, type InsertVote } from './schema';
+
+export type { InsertVote };
 
 export const errorSchemas = {
   validation: z.object({
